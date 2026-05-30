@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  vulnerability-lab:
+    build: .
+    container_name: dockerlab-challenge
+    ports:
+      - "5000:5000"
+      - "2222:22"
+    volumes:
+      - ./app:/var/www/html/app
+    environment:
+      - FLASK_APP=app.py
+      - FLASK_ENV=development
+    networks:
+      - lab-network
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+
+networks:
+  lab-network:
+    driver: bridge

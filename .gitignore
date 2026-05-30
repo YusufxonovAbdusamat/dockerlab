@@ -1,0 +1,46 @@
+# Docker
+.docker/
+*.log
+docker-compose.override.yml
+
+# Virtual environments
+venv/
+env/
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# SSH keys
+private_key
+private_key.pub
+*.pem
+*.key
+
+# Temp files
+*.tmp
+*.bak
+*.backup
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node (if needed)
+node_modules/
+npm-debug.log
